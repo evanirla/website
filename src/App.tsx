@@ -120,7 +120,7 @@ function App() {
           <Typography variant='h6'>Evidence Tracking [Apr 2026 - Aug 2026]</Typography>
           <Typography>
             <p>
-              Served as the technical lead on a project to implement an evidence tracking system into one of our COTS products. The project was delivered on time and was adopted by a client as soon as it was released.
+              Served as the technical lead on a project to implement an evidence tracking system into one of our COTS products. This involved working with brand new proprietary internal technology and loosely defined requirements, so I cut down on scope and involved subject matter experts from the receiving project team and other areas of the company to validate what we were building. The project was delivered on time and was adopted by a client as soon as it was released.
             </p>
           </Typography>
           <Typography variant='h6'>Code Name: KitchenSink [Jul 2025 - Dec 2025]</Typography>
