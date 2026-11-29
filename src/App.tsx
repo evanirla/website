@@ -111,15 +111,15 @@ function App() {
           <Typography variant='h6'>Digital Plan Review [Aug 2026 - Present]</Typography>
           <Typography>
             <p>
-              I play a lead role in a new version of our electronic plan review product, which lets building and planning
-              submissions be reviewed digitally. This covers planning, design, development and people leadership.
-              I'm also part of an initiative to help the team work AI into their day-to-day workflows.
+              Playing a lead role in building a new version of our electronic plan review software, allowing building and planning
+              submissions to be reviewed digitally. This involves planning, design, development, and helping lead the people doing the work.
+              I am also involved in an initiative to help the team better adopt AI into their workflows.
             </p>
           </Typography>
           <Typography variant='h6'>Evidence Tracking [Apr 2026 - Aug 2026]</Typography>
           <Typography>
             <p>
-              I was technical lead on a project to add an evidence tracking system to one of our COTS products.
+              Served as the technical lead on a project to implement an evidence tracking system into one of our COTS products.
             </p>
           </Typography>
           <Typography variant='h6'>Code Name: KitchenSink [Jul 2025 - Dec 2025]</Typography>
@@ -185,10 +185,10 @@ function App() {
               In 2015, I graduated from the <strong>Computer Engineering Technology</strong> program at the <strong>Northern Alberta Institute of Technology</strong>.
               During the summer I worked on migrating a loss appraisal and adjustment system to Microsoft Dynamics CRM.
               In the fall, I began a new Software Developer position at <strong>Computronix</strong> on a team building and maintaining the online licensing systems for the B.C. government.
-              Since then, I've been a part of many successful government contracts and have spent the last 7 years engineering and building internal COTS (commercial off-the-shelf) products used by many of our clients.
+              Since then, I've been a part of many successful government contracts and have spent the last 8 years engineering and building internal COTS (commercial off-the-shelf) products used by many of our clients.
             </p>
             <p>
-              I've played a key role in building and maintaining large software solutions for the past 10 years and have built a broad set of skills across many technologies and communications.
+              I've played a key role in building and maintaining large software solutions for the past 11 years and have built a broad set of skills across many technologies and communications.
               I am a trusted senior resource on the teams that I help lead, providing input into decisions based on my experience and industry knowledge.
             </p>
             <p>
