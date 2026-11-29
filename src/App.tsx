@@ -193,7 +193,7 @@ function App() {
               I've played a key role in building and maintaining large software solutions for the past 11 years and have built a broad set of skills across many technologies and communications.
               I wrote code by hand for 10 years before fully embracing AI in my workflow, and today I do most of my coding with agents. I'm also proficient at developing skills and agents to improve their output.
               I am a trusted senior resource on the teams that I help lead, providing input into decisions based on my experience and industry knowledge.
-              I've led project teams of up to 4 people, and I currently have two assigned supervisees whom I mentor and complete performance reviews for.
+              I've led project teams of up to 4 people, and I currently have two assigned supervisees whom I mentor and complete performance reviews for. As a technical lead, I own the estimates for the projects I lead.
             </p>
             <p>
               When I'm not in the office, I'm usually found renovating a 1958 bungalow, playing a round at my local golf club, or trying desparately to draw to the button at my local curling club.
