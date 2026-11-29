@@ -35,7 +35,7 @@ function App() {
       <main style={{ flex: 1, overflowY: "scroll" }}>
         <section>
           <Typography>
-            I am a seasoned, full-stack software engineer located in Edmonton, Alberta, Canada, working professionally since 2015.
+            I am a seasoned, full-stack software engineer and technical lead located in Edmonton, Alberta, Canada, working professionally since 2015.
           </Typography>
         </section>
         <section>
