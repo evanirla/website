@@ -18,7 +18,7 @@ function App() {
             Evan Irla
           </Typography>
           <Typography>
-            Full-Stack Software Engineer
+            Consultant
           </Typography>
         </Box>
         <Box sx={{ flex: 1 }}></Box>
@@ -108,7 +108,21 @@ function App() {
           <Typography>
             <small>These are the projects I've been a part of in the last couple of years, in reverse chronological order.</small>
           </Typography>
-          <Typography variant='h6'>Code Name: KitchenSink [Jul 2025 - Present]</Typography>
+          <Typography variant='h6'>Digital Plan Review [Aug 2026 - Present]</Typography>
+          <Typography>
+            <p>
+              I play a lead role in a new version of our electronic plan review product, which lets building and planning
+              submissions be reviewed digitally. This covers planning, design, development and people leadership.
+              I'm also part of an initiative to help the team work AI into their day-to-day workflows.
+            </p>
+          </Typography>
+          <Typography variant='h6'>Evidence Tracking [Apr 2026 - Aug 2026]</Typography>
+          <Typography>
+            <p>
+              I was technical lead on a project to add an evidence tracking system to one of our COTS products.
+            </p>
+          </Typography>
+          <Typography variant='h6'>Code Name: KitchenSink [Jul 2025 - Dec 2025]</Typography>
           <Typography>
             <p>
               Planned and organized an upgrade to our base COTS products to the next maintainance release of
