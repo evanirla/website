@@ -190,7 +190,7 @@ function App() {
             </p>
             <p>
               I've played a key role in building and maintaining large software solutions for the past 11 years and have built a broad set of skills across many technologies and communications.
-              I wrote code by hand for 10 years before fully embracing AI in my workflow, and today I do most of my coding with agents.
+              I wrote code by hand for 10 years before fully embracing AI in my workflow, and today I do most of my coding with agents. I'm also proficient at developing skills and agents to improve their output.
               I am a trusted senior resource on the teams that I help lead, providing input into decisions based on my experience and industry knowledge.
             </p>
             <p>
