@@ -120,7 +120,7 @@ function App() {
           <Typography variant='h6'>Evidence Tracking [Apr 2026 - Aug 2026]</Typography>
           <Typography>
             <p>
-              Served as the technical lead on a project to implement an evidence tracking system into one of our COTS products.
+              Served as the technical lead on a project to implement an evidence tracking system into one of our COTS products. The project was delivered on time and was adopted by a client as soon as it was released.
             </p>
           </Typography>
           <Typography variant='h6'>Code Name: KitchenSink [Jul 2025 - Dec 2025]</Typography>
@@ -131,7 +131,7 @@ function App() {
               a number of external teams. This involved defining a detailed project plan with estimates and defining
               project risks with mitigation strategies. After project kick-off, my role was largely focused on leading
               the design and development effort and facilitating coordination between my team and the other teams
-              involved to ensure that timelines and quality standards were being met.
+              involved to ensure that timelines and quality standards were being met. The project was delivered on time.
             </p>
           </Typography>
           <Typography variant='h6'>Product Support Rotation [May 2025 - Jul 2025]</Typography>
@@ -186,12 +186,14 @@ function App() {
               In 2015, I graduated from the <strong>Computer Engineering Technology</strong> program at the <strong>Northern Alberta Institute of Technology</strong>.
               During the summer I worked on migrating a loss appraisal and adjustment system to Microsoft Dynamics CRM.
               In the fall, I began a new Software Developer position at <strong>Computronix</strong> on a team building and maintaining the online licensing systems for the B.C. government.
+              I progressed through Software Developer 1, 2, and 3, before moving into a Consultant role in early 2026.
               Since then, I've been a part of many successful government contracts and have spent the last 8 years engineering and building internal COTS (commercial off-the-shelf) products used by many of our clients.
             </p>
             <p>
               I've played a key role in building and maintaining large software solutions for the past 11 years and have built a broad set of skills across many technologies and communications.
               I wrote code by hand for 10 years before fully embracing AI in my workflow, and today I do most of my coding with agents. I'm also proficient at developing skills and agents to improve their output.
               I am a trusted senior resource on the teams that I help lead, providing input into decisions based on my experience and industry knowledge.
+              I've led project teams of up to 4 people, and I currently have two assigned supervisees whom I mentor and complete performance reviews for.
             </p>
             <p>
               When I'm not in the office, I'm usually found renovating a 1958 bungalow, playing a round at my local golf club, or trying desparately to draw to the button at my local curling club.
