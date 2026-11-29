@@ -59,7 +59,7 @@ function App() {
             <ul>
               <li>Python</li>
               <li>C#</li>
-              <li>Javascript / Typescript</li>
+              <li>JavaScript / TypeScript</li>
               <li>Oracle PL/SQL</li>
             </ul>
           </Typography>
@@ -83,7 +83,7 @@ function App() {
         <section>
           <Typography variant='h5'>Certifications</Typography>
           <Typography>
-            <small>These are the the things that other people say I'm good at.</small>
+            <small>These are the things that other people say I'm good at.</small>
             <ul>
               <li><Link href="https://pythoninstitute.org/pcap">Associate Python Programmer (PCAP)</Link></li>
               <li><Link href="https://www.cjisonline.com/">CJIS Online</Link></li>
@@ -126,7 +126,7 @@ function App() {
           <Typography variant='h6'>Code Name: KitchenSink [Jul 2025 - Dec 2025]</Typography>
           <Typography>
             <p>
-              Planned and organized an upgrade to our base COTS products to the next maintainance release of
+              Planned and organized an upgrade to our base COTS products to the next maintenance release of
               the company's software platform, as well as bringing in enhancements and bug fixes that were implemented by
               a number of external teams. This involved defining a detailed project plan with estimates and defining
               project risks with mitigation strategies. After project kick-off, my role was largely focused on leading
@@ -138,7 +138,7 @@ function App() {
           <Typography>
             <p>
               Spent a few months on a support rotation working with the product support team to help triage and resolve
-              reported issues. This involved many meeting with clients and company staff to determine the root cause of issues
+              reported issues. This involved many meetings with clients and company staff to determine the root cause of issues
               across our entire COTS product suite.
             </p>
           </Typography>
@@ -160,7 +160,7 @@ function App() {
           <Typography variant='h6'>Code Name: GreatValue [Oct 2024 - Mar 2025]</Typography>
           <Typography>
             <p>
-              I helped ramp-up a new technical lead on our team before playing a supporting role as lead developer over a team of 3.
+              I helped ramp up a new technical lead on our team before playing a supporting role as lead developer over a team of 3.
               Halfway through the project, I had to take over the technical lead responsibilities for a month due to unforeseen circumstances.
               This partially involved a pivot in the project plan to crunch the timeline to meet a hard deadline. 
             </p>
@@ -175,7 +175,7 @@ function App() {
             </p>
             <p>
               I served as the lead UX designer and developer on a team of 6, building a new map-centric COTS product for managing inspections/investigations across
-              municipal or state level governments.
+              municipal or state-level governments.
             </p>
           </Typography>
         </section>
@@ -186,8 +186,8 @@ function App() {
               In 2015, I graduated from the <strong>Computer Engineering Technology</strong> program at the <strong>Northern Alberta Institute of Technology</strong>.
               During the summer I worked on migrating a loss appraisal and adjustment system to Microsoft Dynamics CRM.
               In the fall, I began a new Software Developer position at <strong>Computronix</strong> on a team building and maintaining the online licensing systems for the B.C. government.
-              I progressed through Software Developer 1, 2, and 3, before moving into a Consultant role in early 2026.
               Since then, I've been a part of many successful government contracts and have spent the last 8 years engineering and building internal COTS (commercial off-the-shelf) products used by many of our clients.
+              I progressed through Software Developer 1, 2, and 3, before moving into a Consultant role in early 2026.
             </p>
             <p>
               I've played a key role in building and maintaining large software solutions for the past 11 years and have built a broad set of skills across many technologies and communications.
@@ -196,7 +196,7 @@ function App() {
               I've led project teams of up to 4 people, and I currently have two assigned supervisees whom I mentor and complete performance reviews for. As a technical lead, I own the estimates for the projects I lead.
             </p>
             <p>
-              When I'm not in the office, I'm usually found renovating a 1958 bungalow, playing a round at my local golf club, or trying desparately to draw to the button at my local curling club.
+              When I'm not in the office, I'm usually found renovating a 1958 bungalow, playing a round at my local golf club, or trying desperately to draw to the button at my local curling club.
             </p>
           </Typography>
         </section>
